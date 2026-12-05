@@ -1,200 +1,87 @@
-# 🚀 ASP.NET Core Landing Page
+<div align="center">
 
-**A Professional, Customizable Landing Page + Auth-Ready Application**
+# ASP.NET Landing Page
 
-[![Build Status](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml/badge.svg)](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml)
-[![License](https://img.shields.io/badge/License-HTML--Codex-blue)](#license)
-[![.NET](https://img.shields.io/badge/.NET-8.0%20|%209.0%20|%2010.0-blueviolet)](https://dotnet.microsoft.com/)
-[![GitHub Stars](https://img.shields.io/github/stars/SaintAngeLs/asp_net_mvc_landing_page?style=social)](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/stargazers)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-SaintAngeLs-black?logo=github)](https://github.com/SaintAngeLs)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-DevITSharpPRO-black?logo=github)](https://github.com/DevITSharpPRO)
+**Responsive company landing page built with ASP.NET Core 8 Razor Pages – maintained by [ITSharpPro](https://itsharppro.com)**
 
----
+[![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/download/dotnet/8.0)
+[![Razor Pages](https://img.shields.io/badge/ASP.NET_Core-Razor_Pages-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/aspnet/core/razor-pages/)
+[![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
+[![ITSharpPro](https://img.shields.io/badge/ITSharpPro-IT_Pro_Software_Development-1D88D0?style=for-the-badge)](https://itsharppro.com)
+[![Template: HTML Codex](https://img.shields.io/badge/template-HTML_Codex-06A3DA?style=for-the-badge)](https://htmlcodex.com)
 
-## 📌 Overview
+<img src="wwwroot/landing-page.png" alt="ASP.NET Landing Page – home page" width="420">
 
-**ASP.NET Landing Page** is a modern, open-source web application built using **ASP.NET Core 8.0 Razor Pages (C#)**.
-It includes:
+</div>
 
-* A **fully responsive**, visually appealing landing page
-* A clean separation between **landing pages** and **authenticated service pages**
-* Support for **user authentication**, **contact features**, and **extensible modular components**
-* A robust foundation for SaaS platforms, portfolio pages, business websites, or full-stack apps
+## About
 
-This project is based on a template from **HTML Codex**, professionally adapted and restructured for ASP.NET Core.
+A ready-to-use landing page for an IT or service company: hero, services, features, pricing, team,
+testimonials, blog and contact sections, built as **ASP.NET Core 8 Razor Pages**. The visual design comes from
+the free *Startup* template by [HTML Codex](https://htmlcodex.com); the ASP.NET Core project, page structure and
+helpers were built and are maintained by **ITSharpPro – IT Pro Software Development**.
 
----
+| | |
+|---|---|
+| **Owner / maintainer** | [ITSharpPRO](https://github.com/itsharppro) · [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) |
+| **Author** | Andrii Voznesenskyi · [@SaintAngeLs](https://github.com/SaintAngeLs) · [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) |
+| **Maintenance, pull requests** | [@AlexCoreLabs](https://github.com/AlexCoreLabs) · [av@kompea.pl](mailto:av@kompea.pl) |
+| **Repository** | [github.com/itsharppro/asp_net_mvc_landing_page](https://github.com/itsharppro/asp_net_mvc_landing_page) |
 
-## 🌐 Repository & Project Links
+See [AUTHORS.md](AUTHORS.md) for everyone involved and [NOTICE.md](NOTICE.md) for the template credit.
 
-🔗 **Main Repository:**
-[https://github.com/SaintAngeLs/asp_net_mvc_landing_page](https://github.com/SaintAngeLs/asp_net_mvc_landing_page)
+## Features
 
-👥 **Maintained By:**
+- **Eight pages:** Home, About, Services, Blog, Blog detail, Contact, Privacy and Error, built from shared partial views (`Pages/Shared/__*.cshtml`).
+- **Responsive design:** Bootstrap 5, animations, a counter section, a testimonial carousel and a full-screen search overlay.
+- **Automatic page titles and breadcrumbs:** `PageModelExtensions.SetupViewDataTitleFromUrl()` derives the title and the section name from the URL, so a new page needs no extra code.
+- **No database and no external services:** the app serves static content and is easy to host anywhere .NET 8 runs.
+- **HTML-only forms:** the contact, quote, comment and newsletter forms are markup only and do not send data yet. See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#forms) to connect them to email or an API.
 
-* GitHub: [https://github.com/SaintAngeLs](https://github.com/SaintAngeLs)
-* GitHub: [https://github.com/DevITSharpPRO](https://github.com/DevITSharpPRO)
-* Website: [https://itsharppro.com](https://itsharppro.com)
-* Email: [info@itsharppro.com](mailto:info@itsharppro.com)
+## Getting started
 
----
+**Requirements:** [.NET SDK 8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-## 🎨 Preview
-
-![Landing Page Preview](Terapia.Asp.Web/wwwroot/landing-page.png)
-
----
-
-## ✨ Features
-
-### 🎯 Public Landing Section
-
-* Modern, clean, responsive UI
-* Blog, contact page, service listings, hero section
-* Modular partials for easy customization
-
-### 🔒 Authenticated Application Area
-
-* Integrates seamlessly with ASP.NET Core Identity
-* Supports dashboards, profiles, service modules
-* Designed for expansion
-
-### 🛠️ Technical Stack
-
-* **ASP.NET Core 8.0 Razor Pages**
-* Clean separation: `Landing`, `App`, `Account` modules
-* Shared UI components through `Pages/Shared`
-* Performance-optimized Razor layout system
-
----
-
-## 🗂️ Project Structure
-
-```
-Terapia.Asp.Web/
-├── Pages/
-│   ├── Landing/       # Public marketing pages
-│   ├── App/           # Authenticated service pages
-│   ├── Account/       # Login, Register, etc.
-│   └── Shared/        # Layouts, components, partials
-├── wwwroot/           # Static assets
-├── Program.cs
-├── appsettings*.json
-└── Terapia.csproj
-```
-
----
-
-# 🏗️ Build Status (Multi-SDK: .NET 8, .NET 9, .NET 10)
-
-This project includes an automated **GitHub Actions CI workflow** that builds the app on:
-
-* **.NET 8.0**
-* **.NET 9.0**
-* **.NET 10.0**
-
-### 🔧 Workflow File
-
-Link:
-[https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml)
-
-Badge (already added at top):
-
-```md
-[![Build Status](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml/badge.svg)](https://github.com/SaintAngeLs/asp_net_mvc_landing_page/actions/workflows/dotnet-multi-target-build.yml)
-```
-
----
-
-## 🚀 Getting Started
-
-### ✔ Requirements
-
-Download **.NET SDK**:
-[https://dotnet.microsoft.com/download/dotnet/8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
-
----
-
-### 📥 Installation
-
-#### 1. Clone
-
-```sh
-git clone https://github.com/SaintAngeLs/asp_net_mvc_landing_page
-```
-
-#### 2. Navigate
-
-```sh
-cd asp_net_mvc_landing_page/Terapia.Asp.Web
-```
-
-#### 3. Restore
-
-```sh
+```bash
+git clone https://github.com/itsharppro/asp_net_mvc_landing_page.git
+cd asp_net_mvc_landing_page
 dotnet restore
+dotnet run --launch-profile https
 ```
 
-#### 4. Build
+Then open <https://localhost:7124> (or <http://localhost:5032> with `--launch-profile http`). The ports are set in
+`Properties/launchSettings.json`.
 
-```sh
-dotnet build
+**Publish:**
+
+```bash
+dotnet publish -c Release -o publish
+# copy ./publish to the server, then run: dotnet Indotalent.dll
 ```
 
-#### 5. Run
+Project structure, customising the content, deployment and connecting the forms are described in
+**[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)**.
 
-```sh
-dotnet run
-```
+## Contributing
 
-#### 6. Visit
+Issues and pull requests are welcome – see [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[Code of Conduct](CODE_OF_CONDUCT.md). Security problems: please follow [SECURITY.md](SECURITY.md) instead of
+opening a public issue.
 
-* [https://localhost:5001](https://localhost:5001)
-* or [http://localhost:5000](http://localhost:5000)
+If this project helps you, please give it a ⭐.
 
----
+## License and credits
 
-## 🤝 Contributing
+- The **visual template** ("Startup") is © [HTML Codex](https://htmlcodex.com) and used under the
+  [Free HTML Template License](LICENSE). The footer credit link to HTML Codex must stay, unless a
+  [Credit Removal License](https://htmlcodex.com/credit-removal) is bought.
+- The **ASP.NET Core project** (Razor Pages, page models, C# helpers, documentation) is © 2024–2026
+  ITSharpPro and Andrii Voznesenskyi.
 
-We welcome contributions!
+Details in [NOTICE.md](NOTICE.md).
 
-1. Fork
-2. Create a feature branch
-3. Commit changes
-4. Open a pull request
+## Contact
 
-Your help and ideas drive this project forward.
-
----
-
-## ⭐ Support the Project
-
-If you find this useful, please ⭐ **star the repository**:
-[https://github.com/SaintAngeLs/asp_net_mvc_landing_page](https://github.com/SaintAngeLs/asp_net_mvc_landing_page)
-
----
-
-# 📄 License
-
-This project uses a template originally created by **HTML Codex**.
-
-### FREE TEMPLATE LICENSE — HTML Codex
-
-Permission is granted, free of charge, to any person obtaining a copy of this template ("Template"), to deal in the Template without restriction...
-
-(Full license text preserved exactly.)
-
-**Credit Removal License:**
-[https://htmlcodex.com/credit-removal](https://htmlcodex.com/credit-removal)
-
-HTML Codex Contact:
-[https://htmlcodex.com/contact](https://htmlcodex.com/contact)
-
----
-
-## 🙏 Acknowledgements
-
-* **HTML Codex** — Template Source
-* **ItSharpPro Development Team**
-* Community contributors
-* All GitHub users supporting the project with stars
+- ITSharpPro: [info@itsharppro.com](mailto:info@itsharppro.com) · [itsharppro.com](https://itsharppro.com) · +48 730 734 518
+- Andrii Voznesenskyi: [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) · [av@kompea.pl](mailto:av@kompea.pl)
+- Template questions: [htmlcodex.com/contact](https://htmlcodex.com/contact)

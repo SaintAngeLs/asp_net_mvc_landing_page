@@ -1,34 +1,39 @@
 # Contributing to ASP.NET Landing Page
 
-First off, thank you for considering contributing to ASP.NET Landing Page! Your contributions help make this project better.
+Thank you for helping to improve this project! It is maintained by **ITSharpPro** – questions:
+[info@itsharppro.com](mailto:info@itsharppro.com).
 
-## How to Contribute
+## Reporting bugs and suggesting features
 
-### Reporting Bugs
+Open an [issue](https://github.com/itsharppro/asp_net_mvc_landing_page/issues) with the bug report or feature
+request template. For bugs, include the steps to reproduce, the expected and actual result, your browser and
+.NET version and any error message. Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 
-If you find a bug, please create an issue with detailed steps to reproduce the problem. Include any relevant information such as your environment, browser version, and any error messages.
+## Pull requests
 
-### Suggesting Enhancements
+1. Fork the repository (members of the ITSharpPRO organisation can branch directly).
+2. Create a branch from `main`: `feature/<short-name>`, `fix/<short-name>` or `docs/<short-name>`
+   (or `<issue-number>/<short-name>`).
+3. Make your change and check it locally:
+   ```bash
+   dotnet build
+   dotnet run --launch-profile https   # https://localhost:7124
+   ```
+   Check the pages you touched on desktop and mobile widths.
+4. Commit with a short imperative subject, mentioning the issue if there is one: `#12 Add Polish translation`.
+5. Push and open a pull request against `main`, filling in the pull request template (what changed, why,
+   how you tested it, screenshots for visual changes).
 
-We welcome suggestions for new features and improvements. Please create an issue with a clear and detailed description of the enhancement you would like to see.
+Pull requests are reviewed by the maintainers
+([@SaintAngeLs](https://github.com/SaintAngeLs), [@AlexCoreLabs](https://github.com/AlexCoreLabs)).
 
-### Pull Requests
+## Code style
 
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/YourFeature`).
-3. Make your changes.
-4. Commit your changes (`git commit -m 'Add some feature'`).
-5. Push to the branch (`git push origin feature/YourFeature`).
-6. Create a new Pull Request.
+- Follow the existing C# conventions (file-scoped or block namespaces as in the file, `var` where the type is obvious).
+- Keep shared markup in the partial views under `Pages/Shared/__*.cshtml` and reuse them instead of copying sections.
+- Run `dotnet format` before committing.
+- **Keep the HTML Codex footer credit** – removing it breaks the template license (see [NOTICE.md](NOTICE.md)).
 
-### Code Style
+## Code of conduct
 
-Please ensure your code adheres to the existing coding conventions and has proper documentation where necessary.
-
-### Testing
-
-If applicable, please include tests for your changes and ensure all existing tests pass.
-
-## Community
-
-Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) in all interactions with the project.
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) in all project spaces.

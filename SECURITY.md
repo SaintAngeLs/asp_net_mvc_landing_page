@@ -1,11 +1,18 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-We release patches for security vulnerabilities in the following versions:
+Security fixes are made for the latest version on the `main` branch.
 
-* Latest stable release
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please **do not open a public issue** for security problems. Report them privately instead:
 
-If you discover a security vulnerability, please report it by sending an email to [voznesenskijandrej5@gmail.com]. We will investigate and respond as quickly as possible to address the issue.
+- GitHub: [Report a vulnerability](https://github.com/itsharppro/asp_net_mvc_landing_page/security/advisories/new) (private security advisory), or
+- email [info@itsharppro.com](mailto:info@itsharppro.com), with a copy to
+  [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) or [av@kompea.pl](mailto:av@kompea.pl).
+
+Please include what is affected, steps to reproduce and the possible impact. We confirm receipt within
+3 business days and keep you informed until the issue is fixed. We are happy to credit reporters who want that.
+
+Maintained by ITSharpPro – IT Pro Software Development ([itsharppro.com](https://itsharppro.com)).
