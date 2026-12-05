@@ -25,7 +25,7 @@ helpers were built and are maintained by **ITSharpPro – IT Pro Software Develo
 |---|---|
 | **Owner / maintainer** | [ITSharpPRO](https://github.com/itsharppro) · [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) |
 | **Author** | Andrii Voznesenskyi · [@SaintAngeLs](https://github.com/SaintAngeLs) · [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) |
-| **Maintenance, pull requests** | [@AlexCoreLabs](https://github.com/AlexCoreLabs) · [av@kompea.pl](mailto:av@kompea.pl) |
+| **Maintenance, pull requests** | [@AlexCoreLabs](https://github.com/AlexCoreLabs) |
 | **Repository** | [github.com/itsharppro/asp_net_mvc_landing_page](https://github.com/itsharppro/asp_net_mvc_landing_page) |
 
 See [AUTHORS.md](AUTHORS.md) for everyone involved and [NOTICE.md](NOTICE.md) for the template credit.
@@ -83,5 +83,5 @@ Details in [NOTICE.md](NOTICE.md).
 ## Contact
 
 - ITSharpPro: [info@itsharppro.com](mailto:info@itsharppro.com) · [itsharppro.com](https://itsharppro.com) · +48 730 734 518
-- Andrii Voznesenskyi: [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) · [av@kompea.pl](mailto:av@kompea.pl)
+- Andrii Voznesenskyi: [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)
 - Template questions: [htmlcodex.com/contact](https://htmlcodex.com/contact)

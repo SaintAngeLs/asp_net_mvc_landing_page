@@ -101,4 +101,4 @@ Outside the Development environment the app uses `/Error`, HSTS and HTTPS redire
 ## Contacts
 
 - Maintainer: ITSharpPro – [info@itsharppro.com](mailto:info@itsharppro.com), [itsharppro.com](https://itsharppro.com)
-- Author: Andrii Voznesenskyi – [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com), [av@kompea.pl](mailto:av@kompea.pl)
+- Author: Andrii Voznesenskyi – [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)
